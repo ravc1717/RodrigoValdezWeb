@@ -1,0 +1,166 @@
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#0b1225;color:#e8eefb;font:16px/1.7 system-ui,-apple-system,Segoe UI,sans-serif}a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:3px solid #4ed9ff;outline-offset:4px}.wrap{max-width:1120px;padding:0 24px;margin:auto}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:0 max(24px,calc((100vw - 1072px)/2));background:#0b1225ed;border-bottom:1px solid #253454;position:sticky;top:0;z-index:5;backdrop-filter:blur(14px)}.brand{font-size:23px;font-weight:850;letter-spacing:1px}.brand span,.hero h1 span{color:#53d6f8}.nav nav{display:flex;gap:30px}.nav nav a{color:#c4d0e5;font-size:14px}.nav nav a:hover,.card a:hover{color:#53d6f8}.menu{display:none;background:none;color:white;border:1px solid #405071;border-radius:8px;padding:6px 12px;font-size:22px}.hero{position:relative;overflow:hidden;min-height:610px;display:flex;align-items:center;background:radial-gradient(ellipse at 80% 40%,#163e64 0%,#0b1225 60%)}.hero-inner{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center;padding-top:75px;padding-bottom:85px}.eyebrow{color:#5edcf7;font-size:12px;font-weight:750;letter-spacing:2px}.hero h1{font-size:clamp(42px,5vw,70px);line-height:1.12;letter-spacing:-2px;margin:20px 0 10px}.hero h2{font-size:clamp(21px,3vw,30px);font-weight:500;color:#c4d0e5;margin:0}.intro{max-width:590px;color:#aebdd5;font-size:18px;margin:26px 0 32px}.actions{display:flex;flex-wrap:wrap;gap:14px}.btn{display:inline-block;background:#56d5f5;color:#071323;padding:12px 21px;border-radius:9px;font-weight:750;font-size:14px;transition:transform .2s}.btn:hover{transform:translateY(-3px)}.btn.outline{background:transparent;border:1px solid #55708d;color:#e8eefb}.terminal{border:1px solid #37506f;border-radius:16px;background:#101c32;box-shadow:0 22px 60px #0005;overflow:hidden}.dots{padding:14px 18px;background:#1b2a44;color:#fa7b88;letter-spacing:5px}.dots small{letter-spacing:0;color:#95a9c5;margin-left:12px}.terminal pre{padding:20px 22px;overflow:auto;font-size:14px;color:#bcd5f2;line-height:1.9}.terminal em{color:#bc8eff;font-style:normal}.terminal b{color:#66e6c1;font-weight:400}.section{padding:95px 0}.section h2{font-size:clamp(30px,4vw,44px);letter-spacing:-1px;margin:8px 0 28px}.about{display:grid;grid-template-columns:1.2fr .8fr;gap:60px}.about>p{font-size:19px;color:#bfcee1;margin:0}.info{display:grid;gap:15px}.info div{padding:12px 0;border-bottom:1px solid #273751}.info strong{display:block;color:#5edcf7;font-size:13px}.info span{color:#c4d0e5}.shade{background:#101b31}.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.skills article,.card{border:1px solid #2b3c59;border-radius:15px;padding:25px;background:#142139}.skills h3,.card h3{margin:0 0 8px;font-size:21px}.skills p,.card p,.muted{color:#b5c4d9}.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}.card{display:flex;flex-direction:column;min-height:275px}.card .number{color:#53d6f8;font-size:14px;margin-bottom:15px}.card p{font-size:14px;flex:1}.tags{display:flex;gap:7px;flex-wrap:wrap}.tags span{background:#1c3850;color:#8fe7f8;padding:3px 9px;border-radius:5px;font-size:12px}.featured{background:linear-gradient(135deg,#124963,#142139)}.featured a{font-weight:750;color:#65e0ff}.contact{text-align:center;background:radial-gradient(ellipse at center,#153e59,#101b31 70%)}.contact p:not(.eyebrow){color:#bfcee1;max-width:620px;margin:0 auto 28px}.center{justify-content:center}footer{border-top:1px solid #273751;padding:25px 0;color:#95a9c5;font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}@media(max-width:850px){.hero-inner{grid-template-columns:1fr;gap:35px}.hero{min-height:auto}.terminal{max-width:540px}.projects{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr;gap:20px}}@media(max-width:560px){.nav{height:68px}.menu{display:block}.nav nav{display:none;position:absolute;top:68px;left:0;right:0;background:#111f36;padding:22px 24px;flex-direction:column;gap:18px}.nav nav.open{display:flex}.hero-inner{padding-top:62px;padding-bottom:62px}.terminal pre{font-size:12px}.skills,.projects{grid-template-columns:1fr}.section{padding:70px 0}.foot{flex-direction:column}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+/* ==========================================
+   FOTOGRAFÍA PRINCIPAL
+========================================== */
+
+.foto-principal {
+    position: relative;
+    width: 100%;
+    max-width: 520px;
+    margin: 0 auto;
+}
+
+.foto-principal img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    border: 2px solid #38bdf8;
+    box-shadow: 0 20px 60px rgba(0, 191, 255, 0.25);
+}
+
+.foto-etiqueta {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    right: 15px;
+    padding: 15px;
+    background: rgba(10, 20, 40, 0.9);
+    border: 1px solid #38bdf8;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.foto-etiqueta strong {
+    display: block;
+    color: #ffffff;
+    font-size: 18px;
+}
+
+.foto-etiqueta span {
+    color: #38bdf8;
+    font-size: 14px;
+}
+
+
+/* ==========================================
+   TECNOLOGÍAS DE LA PORTADA
+========================================== */
+
+.hero-technologies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.hero-technologies span {
+    padding: 6px 12px;
+    border-radius: 20px;
+    background: rgba(56, 189, 248, 0.1);
+    border: 1px solid rgba(56, 189, 248, 0.4);
+    color: #7dd3fc;
+    font-size: 13px;
+}
+
+
+/* ==========================================
+   SECCIÓN SOBRE MÍ
+========================================== */
+
+.perfil-contenedor {
+    display: grid;
+    grid-template-columns: 380px 1fr;
+    gap: 50px;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.foto-personal {
+    width: 100%;
+}
+
+.foto-personal img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    border: 2px solid #38bdf8;
+    box-shadow: 0 15px 40px rgba(0, 191, 255, 0.2);
+}
+
+.perfil-informacion h3 {
+    font-size: 28px;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.perfil-informacion p {
+    color: #cbd5e1;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+
+/* ==========================================
+   DISEÑO PARA CELULARES
+========================================== */
+
+@media (max-width: 900px) {
+
+    .perfil-contenedor {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .foto-personal {
+        max-width: 420px;
+        margin: 0 auto;
+    }
+
+    .foto-principal {
+        max-width: 450px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .perfil-informacion h3 {
+        font-size: 23px;
+    }
+
+    .foto-etiqueta {
+        padding: 10px;
+    }
+
+    .foto-etiqueta strong {
+        font-size: 16px;
+    }
+
+    .hero-technologies {
+        justify-content: center;
+    }
+
+}
+
+/* CONTACTO PROFESIONAL RODRIGO VALDEZ */
+
+.telefono-contacto {
+    font-size: 28px;
+    font-weight: bold;
+    color: #38bdf8 !important;
+    margin: 20px 0;
+}
+
+.contact h3 {
+    color: #ffffff;
+    font-size: 22px;
+    margin-top: 30px;
+}
+
+.contact .actions {
+    margin-top: 30px;
+}
+
