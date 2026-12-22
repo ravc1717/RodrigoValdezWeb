@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ravc1717.github.io/RodrigoValdezWeb/sitemap.xml
